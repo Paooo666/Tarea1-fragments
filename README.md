@@ -1,4 +1,4 @@
-Descripción:
+###Descripción:###
 Esta es una app en AndroidStudio que demuestra el uso de Fragments y componentes de interfaz gráfica básica (TextFields, Botones, Selectores, Listas y Elementos de Información) utilizando navegación con Navigation Drawer por el menú hamburguesa
 
 Instrucciones de uso:
