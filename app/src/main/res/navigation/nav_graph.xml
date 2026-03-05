@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_text_fields">
+
+    <fragment
+        android:id="@+id/nav_text_fields"
+        android:name="com.example.practica1.TextFragment"
+        android:label="TextFields"
+        tools:layout="@layout/text_fragment" />
+
+    <fragment
+        android:id="@+id/nav_buttons"
+        android:name="com.example.practica1.ButtonFragment"
+        android:label="Botones"
+        tools:layout="@layout/button_fragment"/>
+    <fragment
+        android:id="@+id/nav_selection"
+        android:name="com.example.practica1.SelectionFragment"
+        android:label="Selección"
+        tools:layout="@layout/fragment_selection" />
+
+    <fragment
+        android:id="@+id/nav_lists"
+        android:name="com.example.practica1.ListasFragment"
+        android:label="Listas"
+        tools:layout="@layout/listas_fragment" />
+
+    <fragment
+        android:id="@+id/nav_info"
+        android:name="com.example.practica1.infoFragment"
+        android:label="Información"
+        tools:layout="@layout/info_fragment" />
+
+</navigation>

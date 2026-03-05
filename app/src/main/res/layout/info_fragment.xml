@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5. Elementos de Información"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sirven para mostrar datos al usuario de forma visual, como imágenes (ImageView) o el estado de un proceso (ProgressBar)."
+        android:textColor="#424242"
+        android:textSize="16sp"
+        android:layout_marginBottom="32dp"/>
+
+    <ImageView
+        android:id="@+id/iv_imagen_muestra"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="32dp"
+        android:background="#E0E0E0"
+        android:src="@drawable/whatsapp_image_2026_01_21_at_4_52_22_pm__3_" />
+
+    <ProgressBar
+        android:id="@+id/pb_carga"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#0066CC"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_porcentaje"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Progreso: 0%"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btn_simular_carga"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simular Carga de Datos"/>
+
+</LinearLayout>
